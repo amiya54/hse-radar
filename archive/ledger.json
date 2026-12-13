@@ -4,7 +4,7 @@
  "issues": [
   {
    "date": "2026-12-13",
-   "items": 34,
+   "items": 36,
    "events": [
     {
      "cite": 1,
@@ -50,8 +50,8 @@
     },
     {
      "cite": 8,
-     "title": "严查监测造假：生态环境部部长赴川晋陕，走访多家检测机构 - 京报网",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Eb2x0WDdXaEZZS00wSElGaWFDS3dqWmZZZzNjOTdPQW0ySFhibjRwRGFCSkdRNk5Ddmc5RDBIZmR2OVlzT0JxSXZBcGsyVHNWQ21qS2FDd2RaN0ZLMm5SVlNYRHN3SEQ0OFNKQzBySjR2QQ?oc=5",
+     "title": "严查监测造假：生态环境部部长赴川晋陕，走访多家检测机构 - Sohu",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44WU41SEpRbUxRWGs1WWJOMWhXRzZjZ3h4SmNGUEo4TnNxVWZsemxWRTBkNGtCaVg2UzlxaWxkVFU4NHZZYmF1Q2pJNzNya01feVE?oc=5",
      "src": "GN · 国内生态环境与排放",
      "stage": "other"
     },
@@ -120,118 +120,132 @@
     },
     {
      "cite": 18,
+     "title": "化工学院师生赴应急管理部天津消防研究所开展交流座谈及教育实践活动 - 天津大学新闻网",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwU2QtcUNGZ1I3a3Y4ajFNcS10QUR2N0x1UGNudGF0ckFodXlLOW9saUY4Y3RBbUxvZTkyN040Y1NNbTEyV1E3YTJLang0M2k0QjZTdndZMA?oc=5",
+     "src": "GN · 国内安全生产与监管",
+     "stage": "planned"
+    },
+    {
+     "cite": 19,
      "title": "应急管理部来校进行专题调研 - 中国石油大学（华东）",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pbHFzb0ZzQWJTbU5HamxlLVYweFJzV2c3XzdvVHdZcTNlTnVnYWN5NHlGNUx4c0F6Y0FsT2NkU1U4SVVad1FGdnozc0VyMjMyamlyMkVUT2Zaa25kanc?oc=5",
      "src": "GN · 国内安全生产与监管",
      "stage": "other"
     },
     {
-     "cite": 19,
+     "cite": 20,
      "title": "应急管理部发布12月自然灾害风险形势：西南部分地区可能出现阶段性干旱 - ThePaper.cn",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtM0JlSVJHZGY5Y0R2SFVjRHg4VDR3VTNaQnRicEFlQVBqODZLTlFGSHpsdU9adExwZlIyRmZ0MndmVnJaVUlKZDF6U3hHVy1UdGVCOGd6UExYbGNCM2sxbA?oc=5",
      "src": "GN · 国内安全生产与监管",
      "stage": "other"
     },
     {
-     "cite": 20,
+     "cite": 21,
      "title": "河南45001职业健康安全管理体系认证公司联系电话 - 网易新闻客户端",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kVnlxNUdMVHFqbXNobmlSQjNSeXZQNXZvYkhReFlHZE1BUU9FS1N3bGg5M3JjNF9vdE11dVNPTHBwb25wVFhma0FqSjNrRE9mZmNj?oc=5",
      "src": "GN · 国内职业健康与劳保",
      "stage": "other"
     },
     {
-     "cite": 21,
+     "cite": 22,
      "title": "应急管理部举行国家工作人员集体宪法宣誓仪式 - 中华人民共和国应急管理部",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyODR3YzlzQmYxWmV5UFdUWGRwLXFpTEZKelF0d1VYblR1ak5tMlotMlJGR0JqeHVJclBCaGRTWFZUN0pURWVwUTBkd0VMMWREX0I2MDJjekRZa1k4X0hTYnVTX0Y1YnBzNGRYXw?oc=5",
      "src": "GN · 国内安全生产与监管",
      "stage": "other"
     },
     {
-     "cite": 22,
+     "cite": 23,
      "title": "生态环境部和国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》（GB 3838.1—2026） - 中国水网",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00SlFGVm8wU0VFMm9mSzdvb1VtaFRfckstS0kxYkk0Y3VfNjNSOFNncTFQelBzc0tEbTZuSWs3NXRqTHJOTWt3aWZNX0lBMlNqTXczRg?oc=5",
      "src": "GN · 国内生态环境与排放",
      "stage": "policy"
     },
     {
-     "cite": 23,
+     "cite": 24,
      "title": "视频 | 《生态质量评价标准（试行）》发布（央视《新闻联播》） - 中华人民共和国生态环境部",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lSzBETDFMUjJoZlg0NXA0MEx0dmROR3BjcU84QjdjTktZc19BV21jNHlFTS03M2JqWEZjUVMxbTM3YndBak9yNkVnNi10dDlFT0lDNWJTQWNDX1B5eWdTQVpLa09nMFBCYTNNUXo1a0k?oc=5",
      "src": "GN · 国内生态环境与排放",
      "stage": "policy"
     },
     {
-     "cite": 24,
+     "cite": 25,
      "title": "一图读懂：排污许可证中的排放标准如何确定？ - 北京市人民政府门户网站",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90VXlLX0FFNnRaWHVVVlRmUy1ZeWZRV1IxMlhvdzEwZVlmbTAxZGxsMktqanJpM21CZkpPT0tFeXAwTGQ0YjFYSjdCdm8zSjloTnBsdmF3Z2FxODZuR2hWa3ZaMlZJOXpMOUhqdmpHMHlUejVE?oc=5",
      "src": "GN · 国内生态环境与排放",
      "stage": "policy"
     },
     {
-     "cite": 25,
+     "cite": 26,
      "title": "未按排污许可证规定运维污染防治设施，潍坊盛瑜药业股份有限公司被罚2.6万元 - 凤凰网",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6U1h0TTlLYUNfZlQ2LV9YZGM5QVZWWDFZOWhjY1Rob1dLVkhfR2psVDFtYkZQZndDTzZFeVhwQVVfak8zSUY1X1VUNFI?oc=5",
      "src": "GN · 国内生态环境与排放",
      "stage": "other"
     },
     {
-     "cite": 26,
+     "cite": 27,
      "title": "黑龙江富力煤矿瓦斯爆炸事故调查报告：不按设计施工、安全管理不到位 - ThePaper.cn",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55Y1FpMTRURmJ1OHNrMkpkUU5FRi1UaHp5MllmOEV2ZFhzNklJalN4TnllRGR2OGtWcnExSk9CaGJhNWU2R0FleE5iNGtWS25pakl3VVd6NjBvbHhiMHpsbg?oc=5",
      "src": "GN · 国内安全生产与监管",
      "stage": "other"
     },
     {
-     "cite": 27,
+     "cite": 28,
      "title": "内蒙古呼伦贝尔致3死较大中毒和窒息事故调查报告公布 - ThePaper.cn",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VemtqTTlaXzZPelhDR21sT1VxaXFfQk5PY0Fzc3R0QjhFaXRIcTdkemV1bnhXaTVic3FRcVR6NVZhWnRyN2dTV1p6NHFscFZvYmx2ak1IdkRxeW9BMlpVdA?oc=5",
      "src": "GN · 国内安全生产与监管",
      "stage": "other"
     },
     {
-     "cite": 28,
+     "cite": 29,
      "title": "云南元阳“4·30”较大道路交通事故调查报告公布：4人被建议追究刑责 - ThePaper.cn",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RSVJsZm0yQUhnMkpsSGozR2pPaTJJMEU0RVhyQkViemdFNC1BZUFtWlJPREdwX0UwcUxqMm1MRTNHd0pYU3pXYzFQYU4zMWF1bm1ELU9kTE1mTlZIVWFaag?oc=5",
      "src": "GN · 国内安全生产与监管",
      "stage": "other"
     },
     {
-     "cite": 29,
+     "cite": 30,
      "title": "以赛促学黑龙江职业健康竞赛夯实职业病防治技术基础 - Sohu",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNmJEUXRncXI0TG1wNHlBei1ESmZoU21CRzZKYWw4REtMM3FfeWdfdUNRV2cxcUNPMHlJWmR4bmdJSnRwQWtmdk1NVnJsWFhyU0pQTVpGZzBkSFFfdDVWRkJPVzRYZzcyLU93Qm4zYW4wRElHS3BsYWgwaVowY0FRUWphY0g3M2FiUXV4Zw?oc=5",
      "src": "GN · 国内职业健康与劳保",
      "stage": "other"
     },
     {
-     "cite": 30,
+     "cite": 31,
      "title": "2026年第49周（12月7日-12月11日）深圳市职业病防治院领导接访安排表 - 深圳市卫生健康委员会",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15aW5NOWg3RlFzNllaNG1fQkNFV0NnWDZNaUVfVU5LWVpWdzBIcFp6LXM3R3l0N2RNeE8wQW1qVmtLZ3NEUDlzN3lEX1lQSGJ4UGQ5Wjc5QzRjWlRKeHZRbDh1TTlyRnhHNjdPVjBzb2htWWs?oc=5",
      "src": "GN · 国内职业健康与劳保",
      "stage": "other"
     },
     {
-     "cite": 31,
-     "title": "Skiff Approaches and Opens Fire on a Tanker in Renewed Surge in Piracy",
-     "url": "https://maritime-executive.com/article/skiff-approaches-and-opens-fire-on-a-tanker-in-renewed-surge-in-piracy",
-     "src": "The Maritime Executive",
-     "stage": "other"
-    },
-    {
      "cite": 32,
-     "title": "ABS: Fire safety deficiencies dominate PSC detentions in Q3 2026 - safety4sea",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUDhDR3BRRkhYMk1HM2t2LTQ3VmJBcWJHdi1PUnFsMHJBc1EzZURRbG5FbUo0Q1h0ZkF1dDlQcU53aWE2OER5QTlYcHlFckl3MTdoLVlvbXlaUm96TDFQMVZwVGNaQ092MmlQa3JxV053b1V6RW5nRUtCNFg2MGpRa2tCbnk2TmxJVWMzMGxsb0I?oc=5",
-     "src": "GN · 船舶行业安全管理与PSC",
-     "stage": "other"
-    },
-    {
-     "cite": 33,
      "title": "You are involved in a “minor” Marine Incident…So you think! - gCaptain",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYXpYemxDUTNJYTN1ZnNxZFdSdmFYOGxNV3NZNW1lVDhoU05zM1p2cmtNTDFiWTdyY1BSRlRtOWx2WG8taHBsOG12SzdhanRmcHpLX3lqdV9uSS1MdENUOHlXRjd6NHgzSzBqT0J5N251WFpqcEt1TVpyd1pOVUJEc2hwMA?oc=5",
      "src": "GN · 船舶事故与调查",
      "stage": "other"
     },
     {
+     "cite": 33,
+     "title": "Consultation on methodology for assessing marine navigation safety and emergency response risks of fin/shellfish and seaweed/algal farms",
+     "url": "https://www.gov.uk/government/consultations/consultation-on-methodology-for-assessing-marine-navigation-safety-and-emergency-response-risks-of-finshellfish-and-seaweedalgal-farms",
+     "src": "英国MCA · 法规与征求意见",
+     "stage": "planned"
+    },
+    {
      "cite": 34,
+     "title": "Skiff Approaches and Opens Fire on a Tanker in Renewed Surge in Piracy",
+     "url": "https://maritime-executive.com/article/skiff-approaches-and-opens-fire-on-a-tanker-in-renewed-surge-in-piracy",
+     "src": "The Maritime Executive",
+     "stage": "other"
+    },
+    {
+     "cite": 35,
+     "title": "ABS: Fire safety deficiencies dominate PSC detentions in Q3 2026 - safety4sea",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUDhDR3BRRkhYMk1HM2t2LTQ3VmJBcWJHdi1PUnFsMHJBc1EzZURRbG5FbUo0Q1h0ZkF1dDlQcU53aWE2OER5QTlYcHlFckl3MTdoLVlvbXlaUm96TDFQMVZwVGNaQ092MmlQa3JxV053b1V6RW5nRUtCNFg2MGpRa2tCbnk2TmxJVWMzMGxsb0I?oc=5",
+     "src": "GN · 船舶行业安全管理与PSC",
+     "stage": "other"
+    },
+    {
+     "cite": 36,
      "title": "IMO Experts Recommend New Emissions Factors For Methane-Based Marine Fuels",
      "url": "https://www.hellenicshippingnews.com/imo-experts-recommend-new-emissions-factors-for-methane-based-marine-fuels/",
      "src": "Hellenic Shipping News",
@@ -243,8 +257,8 @@
     "policy": 0,
     "progress": 0,
     "watching": 0,
-    "new": 1,
-    "pool": 1,
+    "new": 3,
+    "pool": 3,
     "closed": 0
    }
   }

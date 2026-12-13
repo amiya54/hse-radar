@@ -515,7 +515,11 @@ jobs:
   # ────────────────────────────────────────────────────────────────────────────────
   deploy-pages:
     needs: [gate, crawl]
-    if: needs.crawl.outputs.pages_ready == 'true'
+    # ★ 修复（2026-12-13）：原来这里用 if: needs.crawl.outputs.pages_ready == 'true'，
+    #   但 pages_prep 步骤带 if: success()，当前面有 continue-on-error 步骤时，
+    #   GitHub 对 job outputs 的捕获不稳定（实测第二轮 output 为空 → deploy 被跳过、
+    #   线上停在旧版）。改为直接依赖 crawl 成功即可：若 index.html 没生成，
+    #   Upload Pages artifact 会失败 → crawl 失败 → deploy 自然不跑，更安全。
     runs-on: ubuntu-latest
     permissions:
       pages: write

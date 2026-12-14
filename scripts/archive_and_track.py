@@ -727,9 +727,9 @@ def build_archive_index(issues, out_path: Path):
         "<!DOCTYPE html><html lang=\"zh-CN\"><head><meta charset=\"utf-8\">"
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
         '<meta name="robots" content="noindex,nofollow">'
-        "<title>过刊库 · 安环情报雷达双周报</title><style>%s</head><body>"
+        "<title>过刊库 · 安环情报雷达</title><style>%s</head><body>"
         '<div class="wrap"><h1>过刊库</h1>'
-        '<div class="sub">安环情报雷达双周报的历史各期。每期独立自包含，可直接打开；'
+        '<div class="sub">安环情报雷达的历史各期。每期独立自包含，可直接打开；'
         '正文里的 #编号 只在本期有效。</div>%s</div></body></html>'
         % (ARCHIVE_CSS, body)
     )
